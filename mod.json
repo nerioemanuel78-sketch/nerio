@@ -1,0 +1,11 @@
+{
+    "geode": "6.0.0",
+    "gd": {
+        "android": "2.2091"
+    },
+    "id": "poblox216.nerio",
+    "name": "Nerio",
+    "version": "v1.0.0",
+    "developer": "POBLOX216",
+    "description": "Auto deco con menu flotante para el editor"
+}
